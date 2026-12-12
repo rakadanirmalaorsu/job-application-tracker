@@ -151,17 +151,37 @@ The tests start an in-memory MongoDB (`mongodb-memory-server`), so they never to
 
 | Login | Dashboard | Add / Edit form |
 |---|---|---|
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![Form](docs/screenshots/form.png) |
+| ![Login](docs/screenshots/login.jpeg) | ![Dashboard](docs/screenshots/dashboard.jpeg) | ![Form](docs/screenshots/form.jpeg) |
 
-Demo video: _<add link>_
+Demo video: N/A (see screenshots above)_
 
 ---
 
 ## 🤖 AI development experience (Code0)
 
-> _Write this section yourself, describing what really happened._
+>## 🤖 AI development experience (Code0)
 
-_Example outline: I used the Code0 VS Code extension throughout development as a pair programmer. I used it mainly for ___, ___ and ___. I always read, ran and tested what it suggested before keeping it; in a few cases I changed or rejected its output because ___._
+I used the Code0 VS Code extension during development to assist with scaffolding MERN code, wiring API routes/validation, and troubleshooting issues. I always reviewed, ran, and tested the generated code myself—including running the 16 Jest tests and testing user flows in the browser—and adjusted or refined suggestions whenever edge cases or environment setups needed custom handling.
+
+### Tasks where I used Code0
+
+1. **Building Express API routes, controllers, and validation/error middleware**
+   - **What I asked:** Helped structure authentication, application CRUD, filtering/search/pagination, and centralized error handling in the backend.
+   - **How Code0 helped:** Generated initial route/controller boilerplate and validation/error-handling structure.
+   - **What I verified:** Tested endpoints with Jest and Supertest and checked error responses for invalid/missing inputs and unauthorized access.
+   - **Outcome:** Working backend API with consistent JSON error responses.
+
+2. **Building React pages, API client, and auth context**
+   - **What I asked:** Helped set up the Axios client with JWT token handling, protected routes, and UI components for login/register, dashboard, and application forms.
+   - **How Code0 helped:** Drafted component structure, API request helpers, and status/filter UI logic.
+   - **What I verified:** Manually tested registration, login, adding/editing/deleting applications, status changes, search/filters, and logout in the browser.
+   - **Outcome:** End-to-end client connected cleanly to the Express backend.
+
+3. **Setting up Jest tests and debugging test/environment behavior**
+   - **What I asked:** Helped write backend test suites and troubleshoot test/database setup issues.
+   - **How Code0 helped:** Suggested test cases for auth, CRUD, authorization, and query/stats behavior, plus setup adjustments.
+   - **What I verified:** Ran the full test suite and confirmed all 16 Jest tests passed cleanly.
+   - **Outcome:** Verified test coverage across auth and application endpoints.
 
 ### Tasks where I used Code0
 
