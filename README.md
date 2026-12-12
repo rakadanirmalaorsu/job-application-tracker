@@ -159,8 +159,6 @@ Demo video: N/A (see screenshots above)_
 
 ## 🤖 AI development experience (Code0)
 
->## 🤖 AI development experience (Code0)
-
 I used the Code0 VS Code extension during development to assist with scaffolding MERN code, wiring API routes/validation, and troubleshooting issues. I always reviewed, ran, and tested the generated code myself—including running the 16 Jest tests and testing user flows in the browser—and adjusted or refined suggestions whenever edge cases or environment setups needed custom handling.
 
 ### Tasks where I used Code0
@@ -183,26 +181,7 @@ I used the Code0 VS Code extension during development to assist with scaffolding
    - **What I verified:** Ran the full test suite and confirmed all 16 Jest tests passed cleanly.
    - **Outcome:** Verified test coverage across auth and application endpoints.
 
-### Tasks where I used Code0
 
-For each one: **what I asked**, **how it helped**, **what I independently verified**, **final outcome**.
-
-1. **_<Task, e.g. designing the Mongoose schemas>_**
-   - How Code0 helped: …
-   - What I verified: …
-   - Outcome: …
-2. **_<Task, e.g. writing the error-handling middleware>_**
-   - How Code0 helped: …
-   - What I verified: …
-   - Outcome: …
-3. **_<Task, e.g. debugging a bug>_**
-   - How Code0 helped: …
-   - What I verified: …
-   - Outcome: …
-4. _(optional)_
-5. _(optional)_
-
----
 
 ## ⚠️ Known limitations
 
